@@ -1,147 +1,35 @@
-<div align="center">
- 
-<!-- Animated header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hey,%20I'm%20Denice!%20👋&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Dev%20•%20Bookworm%20•%20Builder%20of%20Fun%20Things&descAlignY=58&descSize=18" width="100%"/>
- 
-<!-- Typing animation -->
-<a href="https://github.com/D3nic33">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Full+Stack+Developer+%F0%9F%92%BB;Bookworm+%F0%9F%93%9A+%2B+Code+Nerd+%F0%9F%A4%93;Building+things+for+the+love+of+it+%E2%9C%A8;Always+learning%2C+always+growing+%F0%9F%8C%B1" alt="Typing SVG" />
-</a>
- 
-<br/>
-<br/>
- 
-<!-- Fun intro -->
-> *"I don't just read books — I build apps for them too."* 📖✨
- 
-</div>
- 
----
- 
-## 🌟 About Me
- 
-```typescript
-const denice = {
-  github:     "D3nic33",
-  vibe:       "Personal projects & passion builds 🎉",
-  loves:      ["books 📚", "clean code ✨", "learning new things 🌱"],
-  currently:  "Building a full-stack book management app",
-  funFact:    "My TBR list and my side project list are equally endless 😅",
-};
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Denice, full-stack developer en boekenwurm uit Nederland. Ik bouw dingen die ik zelf wil gebruiken."></picture></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="Over mij, als git log. Nu: ik bouw Rugzak, een co-op game, en leer game development, ASP.NET Core en C#. 2026: leesdoelen, notities en highlights voor Shelfy. 2025: begonnen aan Shelfy. 2022: een nieuwsapp en mijn eerste React-project, een to-do app."></picture></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Stack: JavaScript, TypeScript, React, Next.js, Three.js, Tailwind, C#, ASP.NET Core, SQL Server, Unity, Vite, Git."></picture></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rugzak-dark.svg"><img src="assets/rugzak-light.svg" width="100%" alt="Rugzak: een co-op game, nu in de maak."></picture></p>
+
+**Rugzak** is de co-op game waar ik nu aan werk. Ik bouw hem in Unity met C# en leer zo al doende game development. Er is nog geen openbare repo.
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eilandstad-dark.svg"><img src="assets/eilandstad-light.svg" width="100%" alt="Eilandstad: bouw een eiland uit tot een metropool."></picture></p>
+
+**Eilandstad** is een stadsbouwer voor in de browser. Voorzieningen betaal je uit belastingen. Er rijden bussen en metro's, de seizoenen wisselen, en je bewoners hebben een naam en een mening over je stad. Er is nog geen openbare repo.
+
+<p><a href="https://github.com/D3nic33/BookApplication-React-TS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shelfy-dark.svg"><img src="assets/shelfy-light.svg" width="100%" alt="Shelfy: je hele leesleven op één plek."></picture></a></p>
+
+[**Shelfy**](https://github.com/D3nic33/BookApplication-React-TS) houdt bij wat je leest, hebt gelezen en nog wilt lezen. Je zoekt boeken via Google Books, bewaart notities en highlights, stelt leesdoelen in en volgt andere lezers.
+
 ```
- 
----
- 
-## 🚀 Featured Projects
- 
-<div align="center">
- 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">📚 BookApplication</h3>
-      <div align="center">
-        <a href="https://github.com/D3nic33/BookApplication-React-TS">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=D3nic33&repo=BookApplication-React-TS&theme=default&hide_border=true&title_color=7C3AED&icon_color=7C3AED" alt="BookApplication"/>
-        </a>
-        <br/><br/>
-        <p>A full-stack <strong>book management app</strong> — because what's better than combining two obsessions? 📖</p>
-        <p>
-          <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-          <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white"/>
-          <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-        </p>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📰 News App</h3>
-      <div align="center">
-        <a href="https://github.com/D3nic33/news-app">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=D3nic33&repo=news-app&theme=default&hide_border=true&title_color=7C3AED&icon_color=7C3AED" alt="News App"/>
-        </a>
-        <br/><br/>
-        <p>Stay up to date with the world — a <strong>news app</strong> built for the curious mind 🌍</p>
-        <p>
-          <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white"/>
-        </p>
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">✅ To-Do App</h3>
-      <div align="center">
-        <a href="https://github.com/D3nic33/to-do-app">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=D3nic33&repo=to-do-app&theme=default&hide_border=true&title_color=7C3AED&icon_color=7C3AED" alt="To-Do App"/>
-        </a>
-        <br/><br/>
-        <p>Where it all started — a <strong>to-do app</strong> built to learn React and fall in love with it 🌱</p>
-        <p>
-          <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white"/>
-        </p>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🌱 Next Project</h3>
-      <div align="center">
-        <br/>
-        <img src="https://img.shields.io/badge/coming-soon-7C3AED?style=for-the-badge" />
-        <br/><br/>
-        <p>Something new is brewing... ☕</p>
-        <p><em>Watch this space!</em> 👀</p>
-        <br/><br/><br/>
-      </div>
-    </td>
-  </tr>
-</table>
- 
-</div>
- 
----
- 
-## 🛠️ Tech Stack
+┌──────────────────────┐        ┌──────────────────────┐        ┌──────────────┐
+│  React 19            │  /api  │  ASP.NET Core 8      │   EF   │              │
+│  TypeScript, Vite    │ ─────> │  REST API in C#      │ ─────> │  SQL Server  │
+│  Tailwind CSS        │  JWT   │  PBKDF2-SHA256       │  Core  │              │
+└──────────────────────┘        └──────────┬───────────┘        └──────────────┘
+                                           │
+                                           └─────> Google Books API
+```
 
-<div align="center">
+<p><a href="https://github.com/D3nic33/news-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/news-app-dark.svg"><img src="assets/news-app-light.svg" width="100%" alt="News App: het laatste nieuws, afgestemd op je browsertaal."></picture></a></p>
 
-**Frontend**
+[**News App**](https://github.com/D3nic33/news-app) toont nieuws op basis van je browsertaal, zonder je locatie te vragen. Je kunt zoeken of bladeren door categorieën als sport, wetenschap en technologie.
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<p><a href="https://github.com/D3nic33/to-do-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/to-do-app-dark.svg"><img src="assets/to-do-app-light.svg" width="100%" alt="To-Do App: het project waarmee ik React leerde."></picture></a></p>
 
-**Backend**
-
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-
-</div>
-
----
- 
-## 🌱 Always Learning
- 
-I'm a firm believer that you never stop learning — whether that's a new framework, a new design pattern, or a new book genre. Right now I'm deepening my full-stack skills and making things that spark joy ✨
- 
----
- 
-## 📬 Let's Connect
- 
-<div align="center">
- 
-Feel free to explore my repos, open an issue, or just say hi! 🙌
- 
-[![GitHub](https://img.shields.io/badge/GitHub-D3nic33-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/D3nic33)
- 
-</div>
- 
----
- 
-<div align="center">
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
- 
-*Made with 💜 and probably too much coffee*
- 
-</div>
+[**To-Do App**](https://github.com/D3nic33/to-do-app) is waar het met React begon. Je voegt taken toe, vinkt ze af en zet een vlag bij wat voorrang heeft.
